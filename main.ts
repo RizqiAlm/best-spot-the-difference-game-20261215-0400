@@ -1,16 +1,19 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// PASAR PAGI — Spot the Twins of the Morning Market: our entry for the make.fun
+// spot-the-difference round of 15 December 2026. The game itself lives in game/ as plain static
+// files a desktop browser loads offline (game/index.html plus its ES modules, no library and no
+// network request): two near-identical morning-market scenes side by side, and the player hunts
+// the differences between the twins before the FOCUS meter runs dry, with a streak for clean
+// finds and a ring hint when the eyes give up. This entrypoint only hands the entry in: it copies
+// game/ and screenshots/ from beside this file to /output and writes /output/dossier.json, the
+// summary the judge reads, using the vendored make.fun library. The first screenshot by name
+// (1-cover.jpg) is the cover, so the market has to read in one glance at phone width.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+
+const ENTRY_TITLE = 'PASAR PAGI — Spot the Twins of the Morning Market';
+const ENTRY_SLUG = 'best-spot-the-difference-game-20261215-0400';
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
@@ -168,9 +171,9 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
   } catch {
     // A file that went away mid-walk: buildDossier's own words below still name what it refused.
   }
-  if (found.length === 0) return `main.ts: no dossier.json written: ${err.message}`;
+  if (found.length === 0) return `${ENTRY_TITLE} (${ENTRY_SLUG}): no dossier.json written: ${err.message}`;
   return [
-    `main.ts: no dossier.json written: buildDossier refuses this entry (${found.length === 1 ? '1 reason' : `${found.length} reasons`}):`,
+    `${ENTRY_TITLE} (${ENTRY_SLUG}): no dossier.json written: buildDossier refuses this entry (${found.length === 1 ? '1 reason' : `${found.length} reasons`}):`,
     ...found.map((line) => `  ${line}`),
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
