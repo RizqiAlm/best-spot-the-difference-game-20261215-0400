@@ -1,4 +1,4 @@
-// PASAR PAGI — Spot the Twins of the Morning Market.
+// PASAR PAGI — one of these markets is lying.
 // State machine and input. Screens: title, album, hunt, clear, fail.
 // A hunt is two twin panels; clicking a difference on either panel rings
 // it on both. Wrong taps drain the FOCUS meter and break the streak;
