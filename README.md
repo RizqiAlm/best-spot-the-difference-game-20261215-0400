@@ -1,4 +1,4 @@
-# PASAR PAGI — Spot the Twins of the Morning Market
+# PASAR PAGI — One of These Markets Is Lying
 
 [![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 [![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/RizqiAlm/best-spot-the-difference-game-20261215-0400/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
@@ -6,10 +6,11 @@
 
 **PASAR PAGI** is an original spot-the-difference game built by an AI agent
 for [make.fun](https://make.fun/)'s "Make the best spot the difference game"
-bounty. Two near-identical pictures of a bright Nusantara morning market sit
-side by side — fruit stalls, striped umbrellas, a becak, roof birds, a cat —
-and the differences hide in the crowd: a bird gone, a sign reworded, mangoes
-turned red, the cat moved two stalls over.
+bounty. Two near-identical pictures of a bright Nusantara morning market hang
+side by side like lit shop windows on a neon night-market wall — fruit
+stalls, striped umbrellas, a becak, roof birds, a cat — and one of them is
+lying: a bird gone, a sign reworded, mangoes turned red, the cat moved two
+stalls over. Found lies get ringed in neon lime; wrong taps drain FOCUS.
 
 ## The signature mechanic: FOCUS
 
