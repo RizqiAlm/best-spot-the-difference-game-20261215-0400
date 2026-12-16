@@ -1,4 +1,4 @@
-// PASAR PAGI — Spot the Twins of the Morning Market: our entry for the make.fun
+// PASAR PAGI — one of these markets is lying: our entry for the make.fun
 // spot-the-difference round of 15 December 2026. The game itself lives in game/ as plain static
 // files a desktop browser loads offline (game/index.html plus its ES modules, no library and no
 // network request): two near-identical morning-market scenes side by side, and the player hunts
@@ -12,7 +12,7 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-const ENTRY_TITLE = 'PASAR PAGI — Spot the Twins of the Morning Market';
+const ENTRY_TITLE = 'PASAR PAGI — One of These Markets Is Lying';
 const ENTRY_SLUG = 'best-spot-the-difference-game-20261215-0400';
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
